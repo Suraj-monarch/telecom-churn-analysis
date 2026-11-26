@@ -28,7 +28,7 @@ Telecom companies lose significant revenue due to customer churn. This project i
 ## 📁 Folder Structure
 
 ```
-telecom-churn-analysis/
+Customer-churn-analysis/
 │
 ├── data/
 │   └── raw/
